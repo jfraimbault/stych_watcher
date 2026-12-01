@@ -2,32 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Stych Watcher//FR
 BEGIN:VEVENT
-UID:event-drive-7739618@stych-watcher
-DTSTART;TZID=Europe/Paris:20261102T173000
-DTEND;TZID=Europe/Paris:20261102T181500
+UID:event-drive-8041677@stych-watcher
+DTSTART;TZID=Europe/Paris:20261202T191500
+DTEND;TZID=Europe/Paris:20261202T200000
 SUMMARY:Conduite avec R Gwendoline
 LOCATION:Le Cardo T2, 215 route de Rennes - en face de Materiel.net, ORVAULT
-END:VEVENT
-BEGIN:VEVENT
-UID:event-drive-7710857@stych-watcher
-DTSTART;TZID=Europe/Paris:20261104T184500
-DTEND;TZID=Europe/Paris:20261104T201500
-SUMMARY:Conduite avec R Gwendoline
-LOCATION:Le Cardo T2, 215 route de Rennes - en face de Materiel.net, ORVAULT
-END:VEVENT
-BEGIN:VEVENT
-UID:event-drive-7726516@stych-watcher
-DTSTART;TZID=Europe/Paris:20261110T174500
-DTEND;TZID=Europe/Paris:20261110T191500
-SUMMARY:Conduite avec R Gwendoline
-LOCATION:Les Facs, 21 boulevard Guy Mollet Arret Facultés bus 75, NANTES
-END:VEVENT
-BEGIN:VEVENT
-UID:event-drive-8005869@stych-watcher
-DTSTART;TZID=Europe/Paris:20261125T160000
-DTEND;TZID=Europe/Paris:20261125T164500
-SUMMARY:Conduite avec R Gwendoline
-LOCATION:Les Facs, 21 boulevard Guy Mollet Arret Facultés bus 75, NANTES
 END:VEVENT
 BEGIN:VEVENT
 UID:event-drive-8012571@stych-watcher
