@@ -15,4 +15,11 @@ DTEND;TZID=Europe/Paris:20261209T160000
 SUMMARY:Conduite avec R Gwendoline
 LOCATION:Le Cardo T2, 215 route de Rennes - en face de Materiel.net, ORVAULT
 END:VEVENT
+BEGIN:VEVENT
+UID:event-drive-8088473@stych-watcher
+DTSTART;TZID=Europe/Paris:20270106T161500
+DTEND;TZID=Europe/Paris:20270106T170000
+SUMMARY:Conduite avec A Jérémie
+LOCATION:Intermarché Éraudière, 173 route de Saint Joseph Face entrée Principale Intermarché, NANTES
+END:VEVENT
 END:VCALENDAR
