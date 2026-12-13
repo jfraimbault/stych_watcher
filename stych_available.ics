@@ -1,4 +1,18 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Stych Watcher - Disponibles//FR
+BEGIN:VEVENT
+UID:2026-12-19-10:30:00-12:00:00-NANTES-Jérémie_A.@stych-available
+DTSTART:20261219T103000
+DTEND:20261219T120000
+SUMMARY:[DISPO] Conduite avec Jérémie A.
+LOCATION:Intermarché Éraudière, 173 route de Saint Joseph Face entrée Principale Intermarché, NANTES
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-11:15:00-12:00:00-NANTES-Jérémie_A.@stych-available
+DTSTART:20261219T111500
+DTEND:20261219T120000
+SUMMARY:[DISPO] Conduite avec Jérémie A.
+LOCATION:Intermarché Éraudière, 173 route de Saint Joseph Face entrée Principale Intermarché, NANTES
+END:VEVENT
 END:VCALENDAR
