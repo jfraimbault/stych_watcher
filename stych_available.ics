@@ -1,11 +1,4 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Stych Watcher - Disponibles//FR
-BEGIN:VEVENT
-UID:2026-12-22-16:00:00-16:45:00-ORVAULT-Gwendoline_R.@stych-available
-DTSTART:20261222T160000
-DTEND:20261222T164500
-SUMMARY:[DISPO] Conduite avec Gwendoline R.
-LOCATION:Le Cardo T2, 215 route de Rennes - en face de Materiel.net, ORVAULT
-END:VEVENT
 END:VCALENDAR
