@@ -8,11 +8,4 @@ DTEND:20261221T154500
 SUMMARY:[DISPO] Conduite avec Gwendoline R.
 LOCATION:Le Cardo T2, 215 route de Rennes - en face de Materiel.net, ORVAULT
 END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-22-13:00:00-13:45:00-ORVAULT-Gwendoline_R.@stych-available
-DTSTART:20261222T130000
-DTEND:20261222T134500
-SUMMARY:[DISPO] Conduite avec Gwendoline R.
-LOCATION:Le Cardo T2, 215 route de Rennes - en face de Materiel.net, ORVAULT
-END:VEVENT
 END:VCALENDAR
