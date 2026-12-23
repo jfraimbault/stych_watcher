@@ -8,4 +8,11 @@ DTEND:20261229T153000
 SUMMARY:[DISPO] Conduite avec Jérémie A.
 LOCATION:Intermarché Éraudière, 173 route de Saint Joseph Face entrée Principale Intermarché, NANTES
 END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-19:15:00-20:00:00-ORVAULT-Gwendoline_R.@stych-available
+DTSTART:20261229T191500
+DTEND:20261229T200000
+SUMMARY:[DISPO] Conduite avec Gwendoline R.
+LOCATION:Le Cardo T2, 215 route de Rennes - en face de Materiel.net, ORVAULT
+END:VEVENT
 END:VCALENDAR
