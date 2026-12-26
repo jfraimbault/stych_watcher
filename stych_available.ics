@@ -8,4 +8,11 @@ DTEND:20261228T190000
 SUMMARY:[DISPO] Conduite avec Jérémie A.
 LOCATION:Intermarché Éraudière, 173 route de Saint Joseph Face entrée Principale Intermarché, NANTES
 END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-14:45:00-15:30:00-NANTES-Jérémie_A.@stych-available
+DTSTART:20261230T144500
+DTEND:20261230T153000
+SUMMARY:[DISPO] Conduite avec Jérémie A.
+LOCATION:Intermarché Éraudière, 173 route de Saint Joseph Face entrée Principale Intermarché, NANTES
+END:VEVENT
 END:VCALENDAR
